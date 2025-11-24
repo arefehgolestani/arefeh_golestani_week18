@@ -44,7 +44,8 @@ It also includes **form validation**, **modals**, and **state management** using
 
 #### 1. Clone the repository
 ```bash
-git clone <https://github.com/arefehgolestani/arefeh_golestani_week18.git>
+git clone https://github.com/arefehgolestani/arefeh_golestani_week18.git
+
 ```
 #### 2. Install packages
 ```bash
