@@ -60,9 +60,9 @@ npm start
 ## 📁 Folder Structure
 
 src/
- ├── assets/
- ├── components/
- ├── constants/
- ├── context/
- ├── pages/
- └── App.js
+├── assets/ # Images, fonts, icons
+├── components/ # Reusable UI components
+├── constants/ # Static values, config
+├── context/ # React context / providers
+├── pages/ # Application pages
+└── App.js # Root component
